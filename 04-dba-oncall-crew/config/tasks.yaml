@@ -1,0 +1,20 @@
+health_check:
+  description: >
+    Run the diagnostic queries available as tools against {database}.
+    Report the top 3 problems (waits, blocking, expensive queries, missing backups).
+  expected_output: A numbered list of problems, each with the evidence query and its numbers.
+  agent: monitor
+
+tuning_proposal:
+  description: >
+    For each problem in the health check, read its execution plan if relevant
+    and propose one fix with the exact T-SQL to apply.
+  expected_output: One proposal per problem with cause, fix script and expected impact.
+  agent: tuner
+
+change_ticket:
+  description: >
+    Review every proposal for risk and write a change ticket in Markdown:
+    summary, scripts, risk level, rollback script, suggested window, approval needed.
+  expected_output: A Markdown change ticket.
+  agent: reviewer
