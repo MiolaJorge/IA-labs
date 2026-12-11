@@ -1,0 +1,4 @@
+openai>=1.40
+pyodbc>=5.1
+sqlglot>=25.0
+pytest>=8

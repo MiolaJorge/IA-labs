@@ -1,0 +1,8 @@
+Sales.SalesOrderHeader(SalesOrderID PK, OrderDate, DueDate, ShipDate, Status, OnlineOrderFlag, CustomerID FK, TerritoryID FK, SubTotal, TaxAmt, Freight, TotalDue)
+Sales.SalesOrderDetail(SalesOrderID FK, SalesOrderDetailID, OrderQty, ProductID FK, UnitPrice, UnitPriceDiscount, LineTotal)
+Sales.Customer(CustomerID PK, PersonID FK, StoreID, TerritoryID FK, AccountNumber)
+Sales.SalesTerritory(TerritoryID PK, Name, CountryRegionCode, [Group])
+Production.Product(ProductID PK, Name, ProductNumber, Color, ListPrice, ProductSubcategoryID FK, SellStartDate, SellEndDate)
+Production.ProductSubcategory(ProductSubcategoryID PK, ProductCategoryID FK, Name)
+Production.ProductCategory(ProductCategoryID PK, Name)
+Person.Person(BusinessEntityID PK, FirstName, LastName)
